@@ -51,6 +51,10 @@ init('CONVIVA_ACCOUNT_CUSTOMER_KEY');
 
 ## API Reference
 
+### SDK version
+
+Starting with v1.0.5, you can check the loaded Replay SDK version before initialization. Read `ConvivaReplay.version` when using a script tag or import `version` from `@convivainc/conviva-js-replay` when using npm.
+
 ### Functions
 
 #### `init(customerKey)`

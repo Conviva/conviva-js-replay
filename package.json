@@ -1,6 +1,6 @@
 {
   "name": "@convivainc/conviva-js-replay",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Conviva Replay library",
   "main": "conviva-replay.umd.min.js",
   "types": "conviva-replay.umd.d.ts",
@@ -15,7 +15,7 @@
     "Replay"
   ],
   "author": "Conviva Inc",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE.md",
   "bugs": {
     "url": "https://github.com/Conviva/conviva-js-replay/issues"
   },
